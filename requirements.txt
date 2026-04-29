@@ -1,0 +1,8 @@
+﻿langgraph
+langchain-openai
+tavily-python
+ddgs
+wikipedia
+langchain-core
+pydantic-settings
+
